@@ -37,11 +37,11 @@ Este projeto é um sistema web desenvolvido em Flask que oferece múltiplas form
 
 ## Clonar o repositório
 ```
-git clone <repo-url>
+git clone https://github.com/Mateus-RF/web1-auth-Mateus.git
 ```
 
 ```
-cd web1-auth-seunome
+cd web1-auth-Mateus
 ```
 ## Criar e ativar ambiente virtual
 ```
